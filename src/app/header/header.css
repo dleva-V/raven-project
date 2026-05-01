@@ -1,0 +1,21 @@
+.navbar {
+
+  background-color: rgba(10, 10, 10, 0.7) !important;
+
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-link {
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #8a8aff !important; 
+  text-shadow: 0 0 8px rgba(138, 138, 255, 0.6);
+}

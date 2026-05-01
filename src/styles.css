@@ -1,0 +1,18 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  /* Глибокий градієнт: від майже чорного до темно-нічного */
+  background: linear-gradient(135deg, #050505 0%, #1a1a2e 50%, #050505 100%);
+  background-attachment: fixed; /* Градієнт стоїть на місці, контент пливе */
+  color: #d1d1d1;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+h1 {
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  /* Ефект неонового сяйва для заголовка */
+  text-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+}
